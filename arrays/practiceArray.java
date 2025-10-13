@@ -7,12 +7,21 @@ public class practiceArray {
         int max = Integer.MIN_VALUE;
 
         int ages[] = {12, 45, 23, 67, 34, 89, 22, 8, 13};
-        for(int i=0;i<ages.length; i++){
-            if(ages[i]<min){
-                min = ages[i];
+        // for(int i=0;i<ages.length; i++){
+        //     if(ages[i]<min){
+        //         min = ages[i];
+        //     }
+        //     if(ages[i]>max){
+        //         max=ages[i];
+        //     }
+        // }
+        //using for-each loop
+        for(int age: ages){
+            if(age<min){
+                min=age;
             }
-            if(ages[i]>max){
-                max=ages[i];
+            if(age>max){
+                max= age;
             }
         }
         System.out.println("Minimum age is : "+min);
